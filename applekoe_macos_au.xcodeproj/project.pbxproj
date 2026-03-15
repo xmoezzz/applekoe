@@ -1,0 +1,439 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000001 /* ApplekoeHostApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000001 /* ApplekoeHostApp.swift */; };
+		A10000010000000000000002 /* AudioHostModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000002 /* AudioHostModel.swift */; };
+		A10000010000000000000003 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000003 /* ContentView.swift */; };
+		A10000010000000000000004 /* ComponentRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000004 /* ComponentRowView.swift */; };
+		A10000010000000000000005 /* ApplekoeAudioUnit.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000005 /* ApplekoeAudioUnit.swift */; };
+		A10000010000000000000006 /* ApplekoeAudioUnitFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000006 /* ApplekoeAudioUnitFactory.swift */; };
+		A10000010000000000000007 /* ApplekoeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000007 /* ApplekoeViewController.swift */; };
+		A10000010000000000000008 /* ApplekoeDSP.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000008 /* ApplekoeDSP.swift */; };
+		A10000010000000000000009 /* ApplekoeCore.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = A20000010000000000000009 /* ApplekoeCore.xcframework */; };
+		A1000001000000000000000A /* applekoeAU.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = A2000001000000000000000B /* applekoeAU.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A30000010000000000000001 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A1000001000000000000000A /* applekoeAU.appex in Embed App Extensions */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A20000010000000000000001 /* ApplekoeHostApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplekoeHostApp.swift; sourceTree = "<group>"; };
+		A20000010000000000000002 /* AudioHostModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioHostModel.swift; sourceTree = "<group>"; };
+		A20000010000000000000003 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A20000010000000000000004 /* ComponentRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComponentRowView.swift; sourceTree = "<group>"; };
+		A20000010000000000000005 /* ApplekoeAudioUnit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplekoeAudioUnit.swift; sourceTree = "<group>"; };
+		A20000010000000000000006 /* ApplekoeAudioUnitFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplekoeAudioUnitFactory.swift; sourceTree = "<group>"; };
+		A20000010000000000000007 /* ApplekoeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplekoeViewController.swift; sourceTree = "<group>"; };
+		A20000010000000000000008 /* ApplekoeDSP.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplekoeDSP.swift; sourceTree = "<group>"; };
+		A20000010000000000000009 /* ApplekoeCore.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = ApplekoeCore.xcframework; path = build/applekoe/ApplekoeCore.xcframework; sourceTree = SOURCE_ROOT; };
+		A2000001000000000000000A /* applekoeHost.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = applekoeHost.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2000001000000000000000B /* applekoeAU.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = applekoeAU.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2000001000000000000000C /* applekoeHost-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "applekoeHost-Info.plist"; sourceTree = "<group>"; };
+		A2000001000000000000000D /* applekoeAU-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "applekoeAU-Info.plist"; sourceTree = "<group>"; };
+		A2000001000000000000000E /* applekoeHost.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = applekoeHost.entitlements; sourceTree = "<group>"; };
+		A2000001000000000000000F /* applekoeAU.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = applekoeAU.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A40000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A40000010000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000009 /* ApplekoeCore.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A50000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A50000010000000000000002 /* ShellSources */,
+				A50000010000000000000003 /* Config */,
+				A20000010000000000000009 /* ApplekoeCore.xcframework */,
+				A50000010000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A50000010000000000000002 /* ShellSources */ = {
+			isa = PBXGroup;
+			path = xcode_shell/ShellSources;
+			sourceTree = SOURCE_ROOT;
+			children = (
+				A50000010000000000000005 /* Host */,
+				A50000010000000000000006 /* Extension */,
+				A50000010000000000000007 /* Shared */,
+			);
+		};
+		A50000010000000000000003 /* Config */ = {
+			isa = PBXGroup;
+			path = xcode_shell/Config;
+			sourceTree = SOURCE_ROOT;
+			children = (
+				A2000001000000000000000C /* applekoeHost-Info.plist */,
+				A2000001000000000000000D /* applekoeAU-Info.plist */,
+				A2000001000000000000000E /* applekoeHost.entitlements */,
+				A2000001000000000000000F /* applekoeAU.entitlements */,
+			);
+		};
+		A50000010000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A2000001000000000000000A /* applekoeHost.app */,
+				A2000001000000000000000B /* applekoeAU.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A50000010000000000000005 /* Host */ = {
+			isa = PBXGroup;
+			path = Host;
+			sourceTree = "<group>";
+			children = (
+				A20000010000000000000001 /* ApplekoeHostApp.swift */,
+				A20000010000000000000002 /* AudioHostModel.swift */,
+				A20000010000000000000003 /* ContentView.swift */,
+				A20000010000000000000004 /* ComponentRowView.swift */,
+			);
+		};
+		A50000010000000000000006 /* Extension */ = {
+			isa = PBXGroup;
+			path = Extension;
+			sourceTree = "<group>";
+			children = (
+				A20000010000000000000005 /* ApplekoeAudioUnit.swift */,
+				A20000010000000000000006 /* ApplekoeAudioUnitFactory.swift */,
+				A20000010000000000000007 /* ApplekoeViewController.swift */,
+			);
+		};
+		A50000010000000000000007 /* Shared */ = {
+			isa = PBXGroup;
+			path = Shared;
+			sourceTree = "<group>";
+			children = (
+				A20000010000000000000008 /* ApplekoeDSP.swift */,
+			);
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A60000010000000000000001 /* applekoeHost */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A70000010000000000000001 /* Build configuration list for PBXNativeTarget "applekoeHost" */;
+			buildPhases = (
+				A80000010000000000000001 /* Sources */,
+				A40000010000000000000001 /* Frameworks */,
+				A90000010000000000000001 /* Resources */,
+				A30000010000000000000001 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA0000010000000000000001 /* PBXTargetDependency */,
+			);
+			name = applekoeHost;
+			productName = applekoeHost;
+			productReference = A2000001000000000000000A /* applekoeHost.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A60000010000000000000002 /* applekoeAU */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A70000010000000000000002 /* Build configuration list for PBXNativeTarget "applekoeAU" */;
+			buildPhases = (
+				A80000010000000000000002 /* Sources */,
+				A40000010000000000000002 /* Frameworks */,
+				A90000010000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = applekoeAU;
+			productName = applekoeAU;
+			productReference = A2000001000000000000000B /* applekoeAU.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A60000010000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					A60000010000000000000002 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = A70000010000000000000000 /* Build configuration list for PBXProject "applekoe_macos_au" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A50000010000000000000001;
+			productRefGroup = A50000010000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A60000010000000000000001 /* applekoeHost */,
+				A60000010000000000000002 /* applekoeAU */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A90000010000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A90000010000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A80000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000001 /* ApplekoeHostApp.swift in Sources */,
+				A10000010000000000000002 /* AudioHostModel.swift in Sources */,
+				A10000010000000000000003 /* ContentView.swift in Sources */,
+				A10000010000000000000004 /* ComponentRowView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A80000010000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000005 /* ApplekoeAudioUnit.swift in Sources */,
+				A10000010000000000000006 /* ApplekoeAudioUnitFactory.swift in Sources */,
+				A10000010000000000000007 /* ApplekoeViewController.swift in Sources */,
+				A10000010000000000000008 /* ApplekoeDSP.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AA0000010000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A60000010000000000000002 /* applekoeAU */;
+			targetProxy = AA0000020000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXContainerItemProxy section */
+		AA0000020000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A60000010000000000000002;
+			remoteInfo = applekoeAU;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin XCBuildConfiguration section */
+		AB0000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				ARCHS = arm64;
+				EXCLUDED_ARCHS = x86_64;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AB0000010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				ARCHS = arm64;
+				EXCLUDED_ARCHS = x86_64;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		AB0000010000000000000011 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = xcode_shell/Config/applekoeHost.entitlements;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = xcode_shell/Config/applekoeHost-Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				ARCHS = arm64;
+				EXCLUDED_ARCHS = x86_64;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.applekoe.host;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AB0000010000000000000012 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = xcode_shell/Config/applekoeHost.entitlements;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = xcode_shell/Config/applekoeHost-Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				ARCHS = arm64;
+				EXCLUDED_ARCHS = x86_64;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.applekoe.host;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		AB0000010000000000000021 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = xcode_shell/Config/applekoeAU.entitlements;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = xcode_shell/Config/applekoeAU-Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				ARCHS = arm64;
+				EXCLUDED_ARCHS = x86_64;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.applekoe.au;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AB0000010000000000000022 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = xcode_shell/Config/applekoeAU.entitlements;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = xcode_shell/Config/applekoeAU-Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.applekoe.au;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A70000010000000000000000 /* Build configuration list for PBXProject "applekoe_macos_au" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB0000010000000000000001 /* Debug */,
+				AB0000010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A70000010000000000000001 /* Build configuration list for PBXNativeTarget "applekoeHost" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB0000010000000000000011 /* Debug */,
+				AB0000010000000000000012 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A70000010000000000000002 /* Build configuration list for PBXNativeTarget "applekoeAU" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB0000010000000000000021 /* Debug */,
+				AB0000010000000000000022 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000010000000000000001 /* Project object */;
+}

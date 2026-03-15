@@ -1,0 +1,5 @@
+framework module ApplekoeCore {
+  umbrella header "applekoe_core.h"
+  export *
+  module * { export * }
+}

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="980" viewBox="0 0 1500 980">
+  <defs>
+    <style>
+      .title { font: 700 30px Arial, sans-serif; fill: #111; }
+      .subtitle { font: 400 16px Arial, sans-serif; fill: #444; }
+      .h1 { font: 700 20px Arial, sans-serif; fill: #111; }
+      .h2 { font: 700 17px Arial, sans-serif; fill: #111; }
+      .body { font: 400 15px Arial, sans-serif; fill: #222; }
+      .small { font: 400 13px Arial, sans-serif; fill: #333; }
+      .box { fill: #f8f9fb; stroke: #39424e; stroke-width: 2; rx: 16; ry: 16; }
+      .box2 { fill: #eef4ff; stroke: #2c5aa0; stroke-width: 2; rx: 16; ry: 16; }
+      .box3 { fill: #eefaf1; stroke: #2f7d45; stroke-width: 2; rx: 16; ry: 16; }
+      .box4 { fill: #fff6e8; stroke: #a86c00; stroke-width: 2; rx: 16; ry: 16; }
+      .box5 { fill: #fff0f3; stroke: #b2456e; stroke-width: 2; rx: 16; ry: 16; }
+      .arrow { stroke: #333; stroke-width: 2.4; fill: none; marker-end: url(#arrowhead); }
+      .dashed { stroke-dasharray: 8 7; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#333"/>
+    </marker>
+  </defs>
+
+  <text x="50" y="50" class="title">applekoe Architecture</text>
+  <text x="50" y="78" class="subtitle">Apple Silicon audio DSP engine with fused cascade transforms, Rust core, AUv3 integration, and multiple execution backends</text>
+
+  <!-- Apple app layer -->
+  <rect x="60" y="120" width="1380" height="200" class="box"/>
+  <text x="85" y="155" class="h1">Apple Platform Layer</text>
+
+  <rect x="95" y="185" width="300" height="95" class="box2"/>
+  <text x="115" y="215" class="h2">Host App</text>
+  <text x="115" y="242" class="body">Component discovery</text>
+  <text x="115" y="264" class="body">Testing and parameter control</text>
+
+  <rect x="445" y="185" width="300" height="95" class="box2"/>
+  <text x="465" y="215" class="h2">AUv3 Extension</text>
+  <text x="465" y="242" class="body">AUAudioUnit render block</text>
+  <text x="465" y="264" class="body">Audio buffers and lifecycle</text>
+
+  <rect x="795" y="185" width="300" height="95" class="box2"/>
+  <text x="815" y="215" class="h2">Swift Bridge</text>
+  <text x="815" y="242" class="body">Thin Swift wrapper</text>
+  <text x="815" y="264" class="body">Parameter mapping and state control</text>
+
+  <rect x="1145" y="185" width="250" height="95" class="box2"/>
+  <text x="1165" y="215" class="h2">XCFramework</text>
+  <text x="1165" y="242" class="body">ApplekoeCore.xcframework</text>
+  <text x="1165" y="264" class="body">Imported into Xcode</text>
+
+  <line x1="395" y1="232" x2="445" y2="232" class="arrow"/>
+  <line x1="745" y1="232" x2="795" y2="232" class="arrow"/>
+  <line x1="1095" y1="232" x2="1145" y2="232" class="arrow"/>
+
+  <!-- FFI layer -->
+  <rect x="180" y="370" width="1140" height="100" class="box5"/>
+  <text x="205" y="405" class="h1">Stable FFI Boundary</text>
+  <text x="205" y="435" class="body">C ABI for fused cascade creation, reset, coefficient updates, backend selection, and in place block processing</text>
+
+  <line x1="970" y1="280" x2="970" y2="370" class="arrow"/>
+
+  <!-- Rust core -->
+  <rect x="60" y="520" width="1380" height="350" class="box3"/>
+  <text x="85" y="555" class="h1">Rust Core</text>
+
+  <rect x="95" y="590" width="350" height="225" class="box"/>
+  <text x="115" y="620" class="h2">DSP Graph and State Model</text>
+  <text x="115" y="650" class="body">Recursive biquad and cascade definitions</text>
+  <text x="115" y="675" class="body">Per lane and per stage state</text>
+  <text x="115" y="700" class="body">Runtime frame handling</text>
+  <text x="115" y="725" class="body">Layout aware processing</text>
+
+  <rect x="495" y="590" width="420" height="225" class="box4"/>
+  <text x="515" y="620" class="h2">Fused Cascade Compiler</text>
+  <text x="515" y="650" class="body">Build whole cascade block transform</text>
+  <text x="515" y="675" class="body">Construct augmented operator</text>
+  <text x="515" y="700" class="body">[Y; S′] = F_cascade · [X; S]</text>
+  <text x="515" y="725" class="body">One pack, one large GEMM, one write back</text>
+  <text x="515" y="750" class="small">This is the main optimization direction of applekoe</text>
+
+  <rect x="965" y="590" width="440" height="225" class="box2"/>
+  <text x="985" y="620" class="h2">Execution Backends</text>
+  <text x="985" y="650" class="body">Accelerate SGEMM, primary production backend</text>
+  <text x="985" y="675" class="body">AMX matfp, experimental backend</text>
+  <text x="985" y="700" class="body">Scalar recursive fallback and validation path</text>
+  <text x="985" y="725" class="body">Auto selection policy, conservative by default</text>
+
+  <line x1="445" y1="702" x2="495" y2="702" class="arrow"/>
+  <line x1="915" y1="702" x2="965" y2="702" class="arrow"/>
+
+  <!-- dataflow -->
+  <rect x="95" y="900" width="1310" height="52" class="box"/>
+  <text x="115" y="932" class="body">Audio block input  →  pack [X; S]  →  fused cascade transform  →  backend GEMM  →  unpack [Y; S′]  →  output block</text>
+
+  <line x1="750" y1="470" x2="750" y2="520" class="arrow"/>
+
+</svg>
